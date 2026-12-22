@@ -27,3 +27,8 @@
 ![GitHub](https://img.shields.io/badge/github-%23181717?style=flat&logo=github&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05032?style=flat&logo=git&logoColor=white)
 ![Snapcraft](https://img.shields.io/badge/snapcraft-%23E95420?style=flat&logo=snapcraft&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-e7352c.svg?logo=espressif&logoColor=fff)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=000)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?logo=gitlab&logoColor=fff)
+
